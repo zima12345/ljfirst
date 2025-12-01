@@ -1,0 +1,52 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\PERFECT\\.ohos\\config\\default_Gateway1__LJlYc5_9m-4zW0E4MwjrFS4QM7fGdjcgWlI8YlG3yY=.cer",
+          "storePassword": "0000001B073DC361B5A5E90E51CB0B628BEF4E9BC3CE0EF61AEF1E777193529087566FBF4038BC1B91C6D1",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BCDB2DEF76478BFDC7E835BE530D235BF5A673FB4EEC7983E3FCE327AE008B8BC1C80495EB9B7C6",
+          "profile": "C:\\Users\\PERFECT\\.ohos\\config\\default_Gateway1__LJlYc5_9m-4zW0E4MwjrFS4QM7fGdjcgWlI8YlG3yY=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\PERFECT\\.ohos\\config\\default_Gateway1__LJlYc5_9m-4zW0E4MwjrFS4QM7fGdjcgWlI8YlG3yY=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        //指定OpenHarmony应用/元服务编译时的版本
+        "compatibleSdkVersion": 12,
+        //指定OpenHarmony应用/元服务兼容的最低版本
+        "runtimeOS": "OpenHarmony",
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

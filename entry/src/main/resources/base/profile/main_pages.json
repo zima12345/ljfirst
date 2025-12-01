@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/HttpUtilDemo",
+    "pages/HttpTestPage",
+    "pages/MqttTestPage",
+    "pages/SerialTestPage",
+    "pages/CacheTestPage",
+    "pages/CommunicationTestMain",
+    "pages/ThreadTestPage"
+  ]
+}
